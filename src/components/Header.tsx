@@ -1,6 +1,4 @@
 import { useState } from "react";
-import LanguageSelector from "./LanguageSelector";
-
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -44,7 +42,6 @@ export default function Header() {
         {/* Mobile Menu */}
         {isOpen && (
           <div className="md:hidden bg-white rounded-lg mt-2 p-4 flex flex-col gap-3">
-            <div className="flex items-center gap-1 text-sm cursor-pointer"><LanguageSelector/></div>
             <button className=" cursor-pointerborder border-red-500 text-white px-4 py-2 red-500 bg-red-500 rounded hover:bg-red-500 hover:text-white transition">
               Apply Now
             </button>
