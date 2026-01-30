@@ -1,0 +1,21 @@
+@import "tailwindcss";
+.input {
+  @apply border rounded px-4 py-2 w-full;
+}
+
+#reviews.swiper-pagination-fraction,
+#reviews .swiper-pagination-custom,
+#reviews .swiper-horizontal > .swiper-pagination-bullets,
+#reviews .swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: var(--swiper-pagination-bottom, 8px);
+  top: 80%;
+  width: 100%;
+}
+#reviews .swiper.swiper-initialized.swiper-horizontal.swiper-backface-hidden {
+  padding-bottom: 86px;
+}
+#reviews span.swiper-pagination-bullet {
+    background: #fff;
+    height: 25px;
+    width: 25px;
+}

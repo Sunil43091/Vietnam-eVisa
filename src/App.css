@@ -1,0 +1,6 @@
+@media(max-width: 767px) {
+.template-product .loox-rating svg.loox-icon {
+    width: 20px;
+    height: 20px;
+}
+}
